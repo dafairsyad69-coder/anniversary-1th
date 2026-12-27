@@ -1,80 +1,212 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#160911">
-<title>For Ricutttt — Our First Anniversary</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Rissa | Our 1st Anniversary</title>
+
 <style>
-:root{--pink:#ff9fbd;--rose:#f45b83;--cream:#fff3f6}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:#120910;color:var(--cream);font-family:Georgia,serif}
-body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 10%,#67223e 0,transparent 55%),linear-gradient(#120910,#210d19)}
-.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px}
-.hero>div{max-width:680px;animation:fade 1.2s ease}
-.small{font:11px Arial;letter-spacing:4px;text-transform:uppercase;color:var(--pink)}
-h1{font-size:clamp(52px,13vw,94px);font-weight:400;line-height:.98;margin:24px 0}
-h1 i{color:var(--pink);font-weight:400}
-.sub{font:12px Arial;letter-spacing:2px;color:#e6bdcc}
-.heart{font-size:30px;color:var(--rose);margin:28px}
-button{border:1px solid #ff9fbd88;border-radius:40px;padding:14px 24px;background:#ff9fbd16;color:white;font:12px Arial;letter-spacing:1px}
-section{max-width:850px;margin:auto;padding:72px 20px}
-.kicker{text-align:center;color:var(--pink);font:10px Arial;letter-spacing:4px;text-transform:uppercase}
-h2{text-align:center;font-size:clamp(30px,7vw,46px);font-weight:400;margin:15px 0 32px}
-.letter{max-width:680px;margin:auto;padding:clamp(24px,6vw,44px);border:1px solid #ff9fbd38;border-radius:22px;background:#ffffff08;line-height:1.9;color:#f7dfe7;font-size:17px}
-.letter p{margin:0 0 17px}.sign{color:var(--pink);font-style:italic;margin-top:28px}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:680px;margin:30px auto}
-.gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;border-radius:15px;border:1px solid #ff9fbd44}
-.gallery img:first-child{filter:grayscale(1)}
-.gallery img:last-child{grid-column:span 2;aspect-ratio:16/9;object-position:center 35%}
-.note{text-align:center;color:#c5a6b3;font:12px Arial;line-height:1.8}
-.music{text-align:center;margin:28px auto}
-footer{text-align:center;padding:45px 15px 60px;color:#b996a5;font:10px Arial;letter-spacing:3px}
-.float{position:fixed;bottom:-25px;pointer-events:none;color:#ff7da4;animation:up linear forwards}
-@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
-@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #160813, #390d25, #160813);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    margin: auto;
+    padding: 55px 0;
+}
+
+.heart {
+    font-size: 55px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+h1 {
+    color: #ffb6d5;
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.subtitle {
+    color: #ffd5e6;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+button {
+    background: linear-gradient(45deg, #ff4f91, #c2185b);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 16px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff4f9170;
+}
+
+button:active {
+    transform: scale(.96);
+}
+
+.letter {
+    display: none;
+    margin-top: 35px;
+    padding: 25px;
+    background: #ffffff12;
+    border: 1px solid #ff9fc9;
+    border-radius: 18px;
+    text-align: left;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #ffafd0;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 20px;
+    white-space: pre-line;
+}
+
+.photos {
+    margin-top: 35px;
+}
+
+.photos img {
+    width: 100%;
+    border-radius: 18px;
+    margin: 12px 0;
+    border: 2px solid #ffafd0;
+    box-shadow: 0 0 20px #ff4f9140;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #ffafd0;
+    font-size: 14px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 </style>
 </head>
+
 <body>
-<header class="hero"><div>
- <div class="small">A little page made with love</div>
- <h1>For <i>Rissa</i></h1>
- <div class="sub">OUR FIRST ANNIVERSARY · 01 JANUARY</div>
- <div class="heart">♥</div><br>
- <button onclick="document.querySelector('#surat').scrollIntoView({behavior:'smooth'})">BUKA SURAT KECILKU</button>
-</div></header>
-<section id="surat">
- <div class="kicker">To my favorite person</div><h2>Satu tahun, banyak cerita.</h2>
- <article class="letter">
-  <p>Hai, duniaku, Ricutttt. 💗</p>
-  <p>Happy anniversary, duniaku! Nggak terasa ya, kita sudah sejauh ini berjalan bersama. Semoga kita bisa terus bersama, ya. Terima kasih karena sudah menjadi rumah ternyaman untukku saat ini, dan terima kasih juga sudah menjadi pasangan terbaik.</p>
-  <p>Semoga apa pun yang kita rencanakan bisa tercapai bersama. Aamiin. Maaf ya kalau aku masih punya banyak kekurangan. Tapi kamu jangan khawatir, aku akan terus berusaha menjadi pasangan terbaik untukmu. Semoga kita selalu menjadi dua orang yang sama-sama takut kehilangan, saling menjaga, dan saling menghargai.</p>
-  <p>Pokoknya, aku senang banget kamu telah hadir di kehidupanku. Love youuu, cantikku! 💗💗💗💗💗</p>
-  <div class="kicker" style="margin:34px 0 22px">A letter for our 365 days</div>
-  <p>Hey, hey!! First of all... happy 1st anniversary, sayangkuuuu! 🤍🤍</p>
-  <p>Satu tahun penuh cerita, tawa, air mata, pelukan, diam-diam saling mengerti, dan saling bertahan. Nggak nyangka ya kita bisa sampai sejauh ini. Awalnya cuma kenal biasa, lama-lama jadi tempat pulang. Jadi orang yang paling mengerti, jadi satu-satunya yang bisa menenangkan tanpa banyak kata.</p>
-  <p>Selama setahun ini, kamu sudah banyak banget memberikan aku hal-hal yang mungkin nggak bisa aku balas satu per satu. Kesabaran kamu, ketulusan kamu, dan perjuangan kamu untuk terus ada—semua itu nggak pernah aku anggap sepele.</p>
-  <p>Aku tahu kita nggak sempurna. Kadang salah paham, kadang saling bikin kecewa. Tapi hebatnya, kita nggak pernah benar-benar meninggalkan satu sama lain. Selalu ada yang mau memperbaiki, selalu ada yang mau bertahan.</p>
-  <p>Aku bersyukur banget. Dari semua orang yang bisa datang dan pergi, semesta memilih kamu untuk jadi teman yang membuat aku jatuh cinta setiap hari. Dan aku berharap, setiap hari ke depan pun, tetap kamu.</p>
-  <p>Terima kasih ya, sudah bersama aku sampai di titik satu tahun ini. Semoga tahun-tahun selanjutnya bisa kita lewati bersama, saling menjaga, saling menguatkan, dan saling mencintai.</p>
-  <p>Aku sayang kamu.</p>
-  <p class="sign">Selamat 365 hari cinta. 🤍<br>Love youuu, cantikku!<br>With all my love,<br>Daffa ♥</p>
- </article>
-</section>
-<section>
- <div class="kicker">si jembut cantikkk</div><h2>si jembutt</h2>
- <div class="gallery">
-  <img src="foto1.jpg" alt="jembut kecil">
-  <img src="foto2.jpg" alt="rissa jmbut">
-  <img src="foto2.jpg" alt="jembut manis Ricut">
- </div>
- <p class="note">Dua foto yang kamu kirim sudah dimasukkan ke galeri. Foto ketiga sementara memakai foto kedua; nanti bisa diganti dengan foto kenangan lain.</p>
- <div class="music"><button id="play">♫ PUTAR LAGU KITA</button><p class="note">Putar lagu kita sambil membaca surat ini. 💗</p><audio id="song" src="Angle baby.mp3" loop></audio></div>
-</section>
-<footer>MADE WITH LOVE · DAFFA FOR RISSA</footer>
+
+<div class="container">
+
+    <div class="heart">💗</div>
+
+    <h1>For Rissa</h1>
+
+    <p class="subtitle">
+        Happy 1st Anniversary, Sayangku 🤍<br>
+        365 hari bersama, dan masih banyak cerita yang ingin kita tulis.
+    </p>
+
+    <button id="openLetter" onclick="openMyLetter()">
+        💌 BUKA SURAT KECILKU
+    </button>
+
+    <audio id="myMusic" src="Angle baby.mp3" loop></audio>
+
+    <div class="letter" id="letter">
+
+        <h2>Untuk Duniaku 💗</h2>
+
+        <p>Happy anniversary duniaku, ga kerasa ya kita udah sejauh ini jalan sama sama, semoga kita bisa terus bareng ya, makasih ya kamu udah jadi rumah ternyaman aku saat ini, makasih juga kamu udah jadi pasangan terbaik, semoga apapun yang kita rencanakan bisa tercapai sama sama aminn.
+
+Maaf ya kalo aku masih banyak kurangnya, tapi kamu jangan khawatir aku terus berusaha menjadi pasangan yang terbaik buat kamu dan semoga kita adalah orang yang sama sama takut akan kehilangan ya.
+
+Pokoknya aku seneng banget kamu telah hadir di kehidupan aku. Love uuu cantikku 💗💗💗💗💗</p>
+
+        <h2>365 Hari Cinta 🤍</h2>
+
+        <p>Hey hey !! First of all .. happy 1st anniversary Sayanggg kuuuu 🤍🤍
+
+Satu tahun penuh cerita, tawa, air mata, pelukan, diam-diam saling ngerti, dan saling bertahan. Gak nyangka ya kita bisa sampai sejauh ini. Awalnya cuma kenal biasa, lama-lama jadi tempat pulang. Jadi orang yang paling ngerti, jadi satu-satunya yang bisa nenangin tanpa banyak kata.
+
+Selama setahun ini, kamu udah banyak banget ngasih aku hal yang mungkin gak bisa aku balas satu per satu.
+
+Kesabaran kamu, ketulusan kamu, perjuangan kamu buat terus ada, semua itu gak pernah aku anggap sepele. Aku tahu kita gak sempurna. Kadang salah paham, kadang saling bikin kecewa. Tapi hebatnya, kita gak pernah bener-bener ninggalin. Selalu ada yang mau memperbaiki. Selalu ada yang mau bertahan.
+
+Aku bersyukur banget, dari semua orang yang bisa datang dan pergi, semesta milih kamu buat jadi temen aku jatuh cinta setiap hari. Dan aku harap, setiap hari ke depan pun, tetap kamu.
+
+Terima kasih ya, udah bareng aku sampai di titik satu tahun ini. Semoga tahun-tahun selanjutnya bisa kita lewatin bareng, saling jaga, saling kuat, dan saling cinta.
+
+Aku sayang kamu.
+
+Selamat 365 hari cinta 🤍</p>
+
+    </div>
+
+    <div class="photos">
+        <img src="foto1.jpg" alt="Kenangan kita">
+        <img src="foto2.jpg" alt="Foto bersama">
+    </div>
+
+    <div class="footer">
+        Made with love by Daffa ❤️<br>
+        01 January 2025
+    </div>
+
+</div>
+
 <script>
-const audio=document.getElementById('song'),play=document.getElementById('play');
-play.addEventListener('click',async()=>{try{if(audio.paused){await audio.play();play.textContent='Ⅱ JEDA LAGU'}else{audio.pause();play.textContent='♫ PUTAR LAGU KITA'}}catch(e){play.textContent='CEK FILE Angle baby.mp3'}});
-setInterval(()=>{let h=document.createElement('span');h.className='float';h.textContent=Math.random()>.5?'♥':'♡';h.style.left=Math.random()*100+'vw';h.style.fontSize=(13+Math.random()*17)+'px';h.style.animationDuration=(7+Math.random()*6)+'s';document.body.append(h);setTimeout(()=>h.remove(),14000)},850);
+function openMyLetter() {
+    const music = document.getElementById("myMusic");
+    const letter = document.getElementById("letter");
+    const button = document.getElementById("openLetter");
+
+    // Memulai musik saat tombol surat ditekan
+    music.play().then(() => {
+        button.innerHTML = "💗 SURAT TELAH TERBUKA";
+    }).catch((error) => {
+        button.innerHTML = "💗 COBA BUKA LAGI";
+        alert("Musik belum bisa diputar. Silakan tekan tombol sekali lagi.");
+    });
+
+    // Menampilkan surat
+    letter.style.display = "block";
+
+    // Mengarahkan layar ke surat
+    setTimeout(() => {
+        letter.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }, 200);
+}
 </script>
-</body></html>
+
+</body>
+</html>
