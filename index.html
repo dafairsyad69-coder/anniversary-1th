@@ -1,98 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#16070d">
-<title>For Rissa Universary 1th</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160911">
+<title>For Rissa — Our First Anniversary</title>
 <style>
-:root{--pink:#ff8eae;--rose:#ff4f7b;--cream:#fff0f4;--muted:#d9b8c3}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#10070c;color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 15%,#69223d66,transparent 38%),radial-gradient(circle at 10% 80%,#3d102766,transparent 35%);z-index:-1}
-button{font:inherit}
-.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:48px 22px;position:relative}
-.hero-inner{max-width:720px;animation:rise 1.2s ease both}
-.eyebrow{font:11px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:var(--pink)}
-h1{font-size:clamp(42px,11vw,82px);font-weight:400;line-height:1.02;margin:22px 0 14px}
-h1 em{color:var(--pink);font-weight:400}
-.subtitle{font:13px Arial,sans-serif;letter-spacing:2px;color:var(--muted)}
-.heart{font-size:28px;color:var(--rose);margin:24px 0;display:inline-block;animation:pulse 1.6s infinite}
-.cta,.music{border:1px solid #ff8eae88;background:#ff8eae12;color:var(--cream);padding:13px 22px;border-radius:40px;letter-spacing:1px;font:12px Arial,sans-serif;cursor:pointer;transition:.25s}
-.cta:hover,.music:hover{background:#ff8eae2b;transform:translateY(-2px)}
-section{padding:76px 20px;max-width:850px;margin:auto}
-.kicker{text-align:center;font:10px Arial,sans-serif;letter-spacing:4px;color:var(--pink);text-transform:uppercase}
-h2{text-align:center;font-weight:400;font-size:clamp(29px,7vw,44px);margin:14px 0 30px}
-.letter{max-width:680px;margin:auto;padding:clamp(23px,6vw,42px);border:1px solid #ff8eae33;background:linear-gradient(145deg,#ffffff09,#ff8eae08);border-radius:22px;box-shadow:0 18px 70px #0005}
-.letter p{font-size:17px;line-height:1.9;color:#f6dfe7;margin:0 0 17px}
-.signature{color:var(--pink)!important;font-style:italic;margin-top:28px!important}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:680px;margin:32px auto 0}
-.photo{aspect-ratio:4/5;border-radius:15px;overflow:hidden;border:1px solid #ff8eae35;background:linear-gradient(145deg,#542139,#1d0d17);display:flex;align-items:center;justify-content:center;color:#e7b9c8;font:12px Arial,sans-serif;text-align:center;padding:12px}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
-.photo.wide{grid-column:span 2;aspect-ratio:16/9}
-.note{text-align:center;color:#bfa2ad;font:12px Arial,sans-serif;line-height:1.8;margin:18px auto 0;max-width:540px}
-.music-wrap{text-align:center;margin:30px auto 0}
-footer{text-align:center;padding:45px 20px 65px;color:#a98a96;font:11px Arial,sans-serif;letter-spacing:2px}
-.float{position:fixed;bottom:-30px;color:#ff7199;opacity:.55;pointer-events:none;animation:floatUp linear forwards;z-index:5}
-@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
-@keyframes pulse{50%{transform:scale(1.2)}}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@media(max-width:480px){section{padding:60px 18px}.letter p{font-size:16px}.gallery{gap:9px}.photo{border-radius:11px}}
+:root{--pink:#ff9fbd;--rose:#f45b83;--cream:#fff3f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#120910;color:var(--cream);font-family:Georgia,serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 10%,#67223e 0,transparent 55%),linear-gradient(#120910,#210d19)}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px}
+.hero>div{max-width:680px;animation:fade 1.2s ease}
+.small{font:11px Arial;letter-spacing:4px;text-transform:uppercase;color:var(--pink)}
+h1{font-size:clamp(52px,13vw,94px);font-weight:400;line-height:.98;margin:24px 0}
+h1 i{color:var(--pink);font-weight:400}
+.sub{font:12px Arial;letter-spacing:2px;color:#e6bdcc}
+.heart{font-size:30px;color:var(--rose);margin:28px}
+button{border:1px solid #ff9fbd88;border-radius:40px;padding:14px 24px;background:#ff9fbd16;color:white;font:12px Arial;letter-spacing:1px}
+section{max-width:850px;margin:auto;padding:72px 20px}
+.kicker{text-align:center;color:var(--pink);font:10px Arial;letter-spacing:4px;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(30px,7vw,46px);font-weight:400;margin:15px 0 32px}
+.letter{max-width:680px;margin:auto;padding:clamp(24px,6vw,44px);border:1px solid #ff9fbd38;border-radius:22px;background:#ffffff08;line-height:1.9;color:#f7dfe7;font-size:17px}
+.letter p{margin:0 0 17px}.sign{color:var(--pink);font-style:italic;margin-top:28px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:680px;margin:30px auto}
+.gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;border-radius:15px;border:1px solid #ff9fbd44}
+.gallery img:first-child{filter:grayscale(1)}
+.gallery img:last-child{grid-column:span 2;aspect-ratio:16/9;object-position:center 35%}
+.note{text-align:center;color:#c5a6b3;font:12px Arial;line-height:1.8}
+.music{text-align:center;margin:28px auto}
+footer{text-align:center;padding:45px 15px 60px;color:#b996a5;font:10px Arial;letter-spacing:3px}
+.float{position:fixed;bottom:-25px;pointer-events:none;color:#ff7da4;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner">
-    <div class="eyebrow">A little page, made with love</div>
-    <h1>For <em>Rissa</em></h1>
-    <div class="subtitle">OUR 1ST ANNIVERSARY · 01 JANUARY</div>
-    <div class="heart">♥</div><br>
-    <button class="cta" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Buka surat kecilku</button>
-  </div>
-</header>
-
-<section id="letter">
-  <div class="kicker">To my favorite person</div>
-  <h2>Satu tahun, banyak cerita.</h2>
-  <article class="letter">
-    <p>Hai, Rissa.</p>
-    <p>Selamat anniversary yang pertama, sayang. Terima kasih sudah hadir dan menjadi bagian dari cerita hidupku. Satu tahun ini mungkin tidak selalu sempurna. Ada tawa, ada bahagia, ada salah paham, dan ada hal-hal yang masih harus kita pelajari bersama.</p>
-    <p>Aku bersyukur untuk setiap waktu yang kita lewati. Terima kasih sudah bertahan, sudah berbagi cerita, dan sudah memberikan banyak kenangan yang ingin selalu aku ingat.</p>
-    <p>Aku tidak bisa menjanjikan bahwa semuanya akan selalu mudah. Tapi aku ingin terus belajar menjadi lebih baik, lebih mengerti, dan lebih menghargai kamu. Semoga setelah hari ini, masih ada banyak tanggal 1 Januari yang bisa kita rayakan bersama.</p>
-    <p>Jangan pernah merasa sendirian, ya. Aku ingin kita tetap saling menggenggam, saling mendukung, dan tumbuh bersama.</p>
-    <p class="signature">With all my love,<br>Daffa ♥</p>
-  </article>
+<header class="hero"><div>
+ <div class="small">A little page made with love</div>
+ <h1>For <i>Rissa</i></h1>
+ <div class="sub">OUR FIRST ANNIVERSARY · 01 JANUARY</div>
+ <div class="heart">♥</div><br>
+ <button onclick="document.querySelector('#surat').scrollIntoView({behavior:'smooth'})">BUKA SURAT KECILKU</button>
+</div></header>
+<section id="surat">
+ <div class="kicker">To my favorite person</div><h2>Satu tahun, banyak cerita.</h2>
+ <article class="letter">
+  <p>Hai, duniaku, Rissa. 💗</p>
+  <p>Happy anniversary, duniaku! Nggak terasa ya, kita sudah sejauh ini berjalan bersama. Semoga kita bisa terus bersama, ya. Terima kasih karena sudah menjadi rumah ternyaman untukku saat ini, dan terima kasih juga sudah menjadi pasangan terbaik.</p>
+  <p>Semoga apa pun yang kita rencanakan bisa tercapai bersama. Aamiin. Maaf ya kalau aku masih punya banyak kekurangan. Tapi kamu jangan khawatir, aku akan terus berusaha menjadi pasangan terbaik untukmu. Semoga kita selalu menjadi dua orang yang sama-sama takut kehilangan, saling menjaga, dan saling menghargai.</p>
+  <p>Pokoknya, aku senang banget kamu telah hadir di kehidupanku. Love youuu, cantikku! 💗💗💗💗💗</p>
+  <div class="kicker" style="margin:34px 0 22px">A letter for our 365 days</div>
+  <p>Hey, hey!! First of all... happy 1st anniversary, sayangkuuuu! 🤍🤍</p>
+  <p>Satu tahun penuh cerita, tawa, air mata, pelukan, diam-diam saling mengerti, dan saling bertahan. Nggak nyangka ya kita bisa sampai sejauh ini. Awalnya cuma kenal biasa, lama-lama jadi tempat pulang. Jadi orang yang paling mengerti, jadi satu-satunya yang bisa menenangkan tanpa banyak kata.</p>
+  <p>Selama setahun ini, kamu sudah banyak banget memberikan aku hal-hal yang mungkin nggak bisa aku balas satu per satu. Kesabaran kamu, ketulusan kamu, dan perjuangan kamu untuk terus ada—semua itu nggak pernah aku anggap sepele.</p>
+  <p>Aku tahu kita nggak sempurna. Kadang salah paham, kadang saling bikin kecewa. Tapi hebatnya, kita nggak pernah benar-benar meninggalkan satu sama lain. Selalu ada yang mau memperbaiki, selalu ada yang mau bertahan.</p>
+  <p>Aku bersyukur banget. Dari semua orang yang bisa datang dan pergi, semesta memilih kamu untuk jadi teman yang membuat aku jatuh cinta setiap hari. Dan aku berharap, setiap hari ke depan pun, tetap kamu.</p>
+  <p>Terima kasih ya, sudah bersama aku sampai di titik satu tahun ini. Semoga tahun-tahun selanjutnya bisa kita lewati bersama, saling menjaga, saling menguatkan, dan saling mencintai.</p>
+  <p>Aku sayang kamu.</p>
+  <p class="sign">Selamat 365 hari cinta. 🤍<br>Love youuu, cantikku!<br>With all my love,<br>Daffa ♥</p>
+ </article>
 </section>
-
 <section>
-  <div class="kicker">Our little memories</div>
-  <h2>Potongan cerita kita</h2>
-  <div class="gallery">
-    <div class="photo"><span>Tambahkan foto pertama<br><small>foto1.jpg</small></span></div>
-    <div class="photo"><span>Tambahkan foto kedua<br><small>foto2.jpg</small></span></div>
-    <div class="photo wide"><span>Tambahkan foto favorit kalian<br><small>foto3.jpg</small></span></div>
-    <div class="photo"><span>Kenangan lainnya<br><small>foto4.jpg</small></span></div>
-    <div class="photo"><span>Satu lagi untuk kita<br><small>foto5.jpg</small></span></div>
-  </div>
-  <p class="note">Ganti file foto1.jpg sampai foto5.jpg dengan foto kalian sendiri. Simpan foto di folder yang sama dengan index.html.</p>
-  <div class="music-wrap">
-    <button class="music" id="musicBtn" onclick="toggleMusic()">♫ Putar lagu kita</button>
-    <p class="note">Letakkan file musik bernama <b>angel-baby.mp3</b> di folder yang sama.</p>
-    <audio id="song" src="angel-baby.mp3" loop></audio>
-  </div>
+ <div class="kicker">Our little memories</div><h2>Potongan cerita kita</h2>
+ <div class="gallery">
+  <img src="foto1.jpg" alt="Kenangan Rissa hitam putih">
+  <img src="foto2.jpg" alt="Foto Rissa">
+  <img src="foto2.jpg" alt="Kenangan manis Rissa">
+ </div>
+ <p class="note">Dua foto yang kamu kirim sudah dimasukkan ke galeri. Foto ketiga sementara memakai foto kedua; nanti bisa diganti dengan foto kenangan lain.</p>
+ <div class="music"><button id="play">♫ PUTAR LAGU KITA</button><p class="note">Putar lagu kita sambil membaca surat ini. 💗</p><audio id="song" src="Angle baby.mp3" loop></audio></div>
 </section>
 <footer>MADE WITH LOVE · DAFFA FOR RISSA</footer>
 <script>
-const galleryFiles=['foto1.jpg','foto2.jpg','foto3.jpg','foto4.jpg','foto5.jpg'];
-document.querySelectorAll('.photo').forEach((el,i)=>{
-  const img=document.createElement('img');img.src=galleryFiles[i];img.alt='Kenangan Daffa dan Rissa';
-  img.onerror=()=>img.remove();el.prepend(img);
-});
-const song=document.getElementById('song'),btn=document.getElementById('musicBtn');
-async function toggleMusic(){try{if(song.paused){await song.play();btn.textContent='Ⅱ Jeda lagu';}else{song.pause();btn.textContent='♫ Putar lagu kita';}}catch(e){btn.textContent='Tambahkan angel-baby.mp3';}}
-function heart(){const h=document.createElement('div');h.className='float';h.textContent=Math.random()>.5?'♥':'♡';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*20)+'px';h.style.animationDuration=(7+Math.random()*6)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),14000)}
-setInterval(heart,900);
+const audio=document.getElementById('song'),play=document.getElementById('play');
+play.addEventListener('click',async()=>{try{if(audio.paused){await audio.play();play.textContent='Ⅱ JEDA LAGU'}else{audio.pause();play.textContent='♫ PUTAR LAGU KITA'}}catch(e){play.textContent='CEK FILE Angle baby.mp3'}});
+setInterval(()=>{let h=document.createElement('span');h.className='float';h.textContent=Math.random()>.5?'♥':'♡';h.style.left=Math.random()*100+'vw';h.style.fontSize=(13+Math.random()*17)+'px';h.style.animationDuration=(7+Math.random()*6)+'s';document.body.append(h);setTimeout(()=>h.remove(),14000)},850);
 </script>
-</body>
-</html>
+</body></html>
